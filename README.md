@@ -18,6 +18,6 @@ The purpose of this project is to explore an HR dataset and identify key factors
 
 - `project-sql.sql`: The main SQL script containing all the queries used for the analysis, including Common Table Expressions (CTEs) for grouping data by salary and experience.
 - `HR_SQL_Portfolio_Dataset.xlsx`: The raw dataset used for the analysis.
-- `HR_SQL_6_Table_Dataset/`: Additional dataset files.
+- `HR_SQL_6_Table_Dataset/`: Convereted main data set into 6 table dataset for effiecient analysis..
 
 This project demonstrates practical skills in data exploration, aggregation, and the use of SQL CTEs for more complex data segmentation.
